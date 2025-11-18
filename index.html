@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Portfolio</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav>
+        <div class="logo">Daniel.</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- ===== HOME SECTION ===== -->
+    <section id="home">
+        <div class="home-content">
+            <h1>Hello, I'm Daniel</h1>
+            <h2>Creative Designer & Remote Assistant</h2>
+            <p>
+                I design clean, modern interfaces, create engaging thumbnails and graphics,
+                and help people and brands stay organized with digital tools.
+            </p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about">
+        <div class="about-container">
+
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>
+                    I'm Daniel, a passionate digital creator who enjoys turning ideas into beautiful,
+                    functional designs. I specialize in crafting clean user interfaces,
+                    designing eye-catching thumbnails, and helping brands communicate clearly online.
+                </p>
+
+                <p>
+                    I have experience in Photoshop, communication, basic web development,
+                    and creating simple tech solutions for small businesses.
+                    My goal is to grow into a full-stack web developer while providing
+                    meaningful digital services to individuals and brands.
+                </p>
+
+                <p>
+                    When I'm not working, I'm learning new tools, helping people organize their digital space,
+                    and building creative projects that challenge me every day.
+                </p>
+
+                <a href="#projects" class="btn about-btn">See My Projects</a>
+            </div>
+
+            <div class="about-image">
+                <img src="me.jpg" alt="Profile Photo">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section id="projects">
+        <div class="projects-container">
+
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">A few creative works and digital solutions I’ve built.</p>
+
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://i.postimg.cc/3JcybV3s/project1.jpg" alt="">
+                    </div>
+                    <h3>Brand Identity Design</h3>
+                    <p>
+                        Designed a clean visual identity for a health brand including
+                        a logo, color palette, business card, and Instagram templates.
+                    </p>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://i.postimg.cc/bNP3vQvp/project2.jpg" alt="">
+                    </div>
+                    <h3>Inventory Tracker System</h3>
+                    <p>
+                        Built a simple Google Sheets + App Script system that tracks stock levels
+                        and sends alerts when items run low.
+                    </p>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://i.postimg.cc/hG92hnrc/project3.jpg" alt="">
+                    </div>
+                    <h3>Thumbnails & Social Designs</h3>
+                    <p>
+                        Created compelling YouTube thumbnails and Instagram posts for
+                        brands to increase engagement and visibility.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact">
+        <div class="contact-container">
+
+            <h2 class="section-title">Contact Me</h2>
+            <p class="section-subtitle">Feel free to reach out for projects, collaborations, or remote opportunities.
+            </p>
+
+            <div class="contact-content">
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p><strong>Email:</strong> danielessien39@gmail.com</p>
+                    <p><strong>Phone:</strong> 059 609 6446</p>
+                    <p><strong>Location:</strong> Accra, Ghana</p>
+                </div>
+
+                <!-- Contact Form -->
+                <form class="contact-form" onsubmit="return validateForm()">
+                    <input type="text" id="name" placeholder="Your Name">
+                    <input type="email" id="email" placeholder="Your Email">
+                    <textarea id="message" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+
+            </div>
+            <!-- Contact Form -->
+            <form class="contact-form" onsubmit="return validateForm()">
+                <input type="text" id="name" placeholder="Your Name">
+                <input type="email" id="email" placeholder="Your Email">
+                <textarea id="message" placeholder="Your Message"></textarea>
+                <button type="submit" class="btn">Send Message</button>
+
+                <!-- SOCIAL CONTACT LINKS BELOW FORM -->
+                <div class="contact-socials">
+                    <a href="mailto:danielessien39@gmail.com" class="social-link">📧 Email</a>
+                    <a href="https://wa.me/233596096446" target="_blank" class="social-link">💬 WhatsApp</a>
+                    <a href="https://www.linkedin.com" target="_blank" class="social-link">🔗 LinkedIn</a>
+                </div>
+            </form>
+
+        </div>
+    </section>
+
+
+    <!-- Link JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
